@@ -1,0 +1,28 @@
+<Window x:Class="VingenCloud.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="VingenCloud 2.0" Width="760" Height="500"
+        Background="#0B0B0F" Foreground="#EEEEEE"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="0">
+            <Button x:Name="SignInButton" Content="Войти в SoundCloud"
+                    Click="SignIn_Click" Padding="12,6" Margin="0,0,10,0"/>
+            <Button Content="Открыть MP3" Click="Open_Click"
+                    Padding="12,6" Margin="0,0,10,0"/>
+            <Button x:Name="PlayButton" Content="▶" Width="50"
+                    Click="Play_Click" Padding="12,6"/>
+        </StackPanel>
+
+        <Canvas x:Name="Visualizer" Grid.Row="1" Margin="0,20,0,20"/>
+
+        <TextBlock x:Name="StatusText" Grid.Row="2" Text="Готов"
+                   Foreground="#FF7A00" FontSize="14"/>
+    </Grid>
+</Window>
