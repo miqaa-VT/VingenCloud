@@ -88,7 +88,7 @@ public partial class MainWindow : Window
         {
             _timer.Stop();
             _audio.Load(dlg.FileName);
-            StatusText.Text = Path.GetFileName(dlg.FileName);
+            StatusText.Text = System.IO.Path.GetFileName(dlg.FileName);
             PlayButton.Content = "▶";
         }
         catch (Exception ex)
