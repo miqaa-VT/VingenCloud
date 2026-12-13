@@ -1,5 +1,6 @@
 using NAudio.Dsp;
 using NAudio.Wave;
+using NAudio.CoreAudioApi;
 using Complex = NAudio.Dsp.Complex;
 
 namespace VingenCloud.Services;
